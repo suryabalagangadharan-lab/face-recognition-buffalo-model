@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Face Recognition — ArcFace + RetinaFace (InsightFace)
 
 A clean, modern real-time face recognition system built entirely on deep learning.
@@ -122,3 +123,6 @@ This shows you the actual cosine distances so you can tune the threshold precise
 | 0.25 – 0.40 | Likely same person (default threshold: 0.40) |
 | 0.40 – 0.60 | Uncertain |
 | 0.60 + | Different person |
+=======
+# Face-recognition-using-deep-learning-method-with-RetinaFace-ArcFace-Buffalo_L
+>>>>>>> c3eb66262c8fb455428e8f473aa4d87b45f78eff
